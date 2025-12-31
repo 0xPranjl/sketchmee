@@ -1,0 +1,168 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SketchMEE Invoice - SM-INV/2025/001</title>
+    <!-- Load Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- Configure Tailwind to use Inter font -->
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    fontFamily: {
+                        sans: ['Inter', 'sans-serif'],
+                    },
+                },
+            },
+        }
+    </script>
+    <style>
+        /* Add a light background to the whole page */
+        body {
+            background-color: #f3f4f6; /* Tailwind gray-100 */
+            overflow-x: hidden; /* Removes horizontal scroll bar */
+        }
+
+        /* Ensure container doesn’t overflow */
+        .invoice-container {
+            max-width: 100%;
+            overflow-x: hidden;
+        }
+
+        table {
+            width: 100%;
+            table-layout: fixed; /* Prevents table from expanding beyond container */
+        }
+
+        td, th {
+            word-wrap: break-word;
+        }
+    </style>
+</head>
+<body class="font-sans antialiased">
+
+    <!-- Invoice Container -->
+    <div class="invoice-container container mx-auto max-w-3xl p-4 sm:p-8 my-8 sm:my-12">
+        <div class="bg-white rounded-lg shadow-lg p-6 sm:p-10">
+
+            <!-- Header Section -->
+            <div class="flex flex-wrap justify-between items-start mb-8">
+                <div>
+                    <h1 class="text-3xl font-bold text-gray-900">INVOICE</h1>
+                </div>
+                <div class="text-right mt-4 sm:mt-0">
+                    <h2 class="text-xl font-semibold text-gray-800">SketchMEE</h2>
+                    <p class="text-sm text-gray-600">Handmade Portraits, Custom Sketches & Premium Gifting Solutions</p>
+                </div>
+            </div>
+
+            <!-- Invoice Details & Billed From/To -->
+            <div class="grid grid-cols-1 sm:grid-cols-2 gap-8 mb-10">
+                <!-- Billed From -->
+                <div>
+                    <h3 class="text-xs font-semibold uppercase text-gray-400 mb-2">Billed From</h3>
+                    <p class="font-bold text-gray-800">SketchMEE</p>
+                    <p class="text-sm text-gray-600">Bihar, India</p>
+                    <p class="text-sm text-gray-600">Email: ceo@sketchmee.in</p>
+                    <p class="text-sm text-gray-600">Website: www.sketchmee.in</p>
+                </div>
+
+                <!-- Billed To & Invoice Info -->
+                <div class="sm:text-right">
+                    <h3 class="text-xs font-semibold uppercase text-gray-400 mb-2">Billed To</h3>
+                    <p class="font-bold text-gray-800">Pranjal Maurya</p>
+                    <p class="text-sm text-gray-600">Varanasi, India</p>
+
+                    <div class="mt-4">
+                        <p class="text-sm text-gray-600">
+                            <span class="font-semibold text-gray-700">Invoice No.:</span>
+                            SM-INV/2025/001
+                        </p>
+                        <p class="text-sm text-gray-600">
+                            <span class="font-semibold text-gray-700">Date:</span>
+                            04 November 2025
+                        </p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Description of Services -->
+            <div class="mb-8">
+                <h3 class="text-xs font-semibold uppercase text-gray-400 mb-2">Description of Services</h3>
+                <p class="text-sm text-gray-600">Premium Handmade Custom Sketch Artwork provided to clients through SketchMEE platform, created by Indian artists.</p>
+            </div>
+
+            <!-- Items Table -->
+            <div class="rounded-lg border border-gray-200 mb-8">
+                <table class="min-w-full divide-y divide-gray-200">
+                    <thead class="bg-gray-50">
+                        <tr>
+                            <th scope="col" class="px-4 py-3 text-left text-xs font-medium text-gray-500 uppercase tracking-wider">Item</th>
+                            <th scope="col" class="px-4 py-3 text-left text-xs font-medium text-gray-500 uppercase tracking-wider">Description</th>
+                            <th scope="col" class="px-4 py-3 text-center text-xs font-medium text-gray-500 uppercase tracking-wider">Qty</th>
+                            <th scope="col" class="px-4 py-3 text-right text-xs font-medium text-gray-500 uppercase tracking-wider">Unit Price (₹)</th>
+                            <th scope="col" class="px-4 py-3 text-right text-xs font-medium text-gray-500 uppercase tracking-wider">Total (₹)</th>
+                        </tr>
+                    </thead>
+                    <tbody class="bg-white divide-y divide-gray-200">
+                        <tr>
+                            <td class="px-4 py-4 text-sm font-medium text-gray-900">1</td>
+                            <td class="px-4 py-4 text-sm text-gray-600">Handmade Portrait Artwork (Custom Client Order)</td>
+                            <td class="px-4 py-4 text-sm text-gray-600 text-center">1</td>
+                            <td class="px-4 py-4 text-sm text-gray-600 text-right">3,500.00</td>
+                            <td class="px-4 py-4 text-sm text-gray-800 font-semibold text-right">3,500.00</td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+
+            <!-- Totals Section -->
+            <div class="flex justify-end mb-8">
+                <div class="w-full max-w-xs">
+                    <div class="flex justify-between text-sm text-gray-600 mb-2">
+                        <span>Subtotal:</span>
+                        <span>₹3,500.00</span>
+                    </div>
+                    <div class="flex justify-between text-sm text-gray-600 mb-2">
+                        <span>GST (18%):</span>
+                        <span>₹630.00</span>
+                    </div>
+                    <div class="border-t border-gray-300 my-2"></div>
+                    <div class="flex justify-between text-lg font-bold text-gray-900">
+                        <span>Total Payable:</span>
+                        <span>₹4,130.00</span>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Payment & Signature -->
+            <div class="grid grid-cols-1 sm:grid-cols-2 gap-8 pt-6 border-t border-gray-200">
+                <!-- Payment Method -->
+                <div>
+                    <h3 class="text-xs font-semibold uppercase text-gray-400 mb-2">Payment Details</h3>
+                    <p class="text-sm text-gray-600">
+                        <span class="font-semibold text-gray-700">Method:</span>
+                        Razorpay Business Account
+                    </p>
+                    <p class="text-sm text-gray-600">
+                        <span class="font-semibold text-gray-700">Mode:</span>
+                        Online
+                    </p>
+                </div>
+
+                <!-- Authorized Signatory -->
+                <div class="sm:text-right">
+                    <h3 class="text-xs font-semibold uppercase text-gray-400 mb-2">Authorized Signatory</h3>
+                    <p class="text-sm text-gray-600 italic">(Digital Signature)</p>
+                    <p class="text-lg font-semibold text-gray-800 mt-4">Anurag Kumar Thakur</p>
+                    <p class="text-sm text-gray-600">Founder & CEO, SketchMEE</p>
+                </div>
+            </div>
+
+        </div>
+    </div>
+
+</body>
+</html>
